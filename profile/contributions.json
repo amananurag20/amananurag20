@@ -1,11 +1,7 @@
 {
   "source": "https://github.com/users/amananurag20/contributions",
-  "through": "2026-12-23",
+  "through": "2026-12-24",
   "days": [
-    {
-      "date": "2026-11-23",
-      "count": 14
-    },
     {
       "date": "2026-11-24",
       "count": 24
@@ -124,6 +120,10 @@
     },
     {
       "date": "2026-12-23",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
       "count": 0
     }
   ]
